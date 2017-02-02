@@ -12,7 +12,7 @@ We don't have a fixed ETA yet, therefore we are sticking with **AIR** (As It Rel
 
 > **Can we extend Xtruct?**
 
-Yes, you can write you own plugins and exporters
+Yes, you can write you own plugins and exporters. Editor extensions will be classified as extensions/editor extensions/editor packages. Remember, extensions flexibility depends on the api.
 
 > **What exporters will be avaliable from the start?**
 
