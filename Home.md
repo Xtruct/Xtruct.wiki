@@ -4,6 +4,7 @@ As of right now there's nothing here yet, stay tuned, something will be added p 
 
 ## Current version
 [Prototype 1](https://github.com/Xtruct/Xtruct/releases/tag/v0.0.1-pre-alpha)
+[Prototype 1.1](https://github.com/Xtruct/Xtruct/releases/tag/v0.0.2-pre-alpha)
 
 ## Here's a quick FAQ
 > **What's the ETA?**
